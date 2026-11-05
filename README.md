@@ -39,6 +39,8 @@ The recovered [conversion script](05_verification/sources/convert_fixedsplit_che
 - Follow [11_android_validation_source/README.md](11_android_validation_source/README.md) to prepare and run the later 218-image validation. It provides the SDK, Java and library requirements, build commands, device instructions and output retrieval steps.
 - Retained timing evidence is in [05_verification](05_verification/). Later device comparisons and environment records are in [12_android_fidelity](12_android_fidelity/).
 
+On Windows, use `git clone --config core.autocrlf=false <repository-url>` to preserve the original bytes for the Android SHA-256 checks.
+
 ## Statistical analysis
 
 From the repository root, use separate Python 3.12 environments for the two workflows:
@@ -55,7 +57,7 @@ python -m pip install -r requirements_source_intervals.txt
 python run_source_intervals.py
 ```
 
-This recalculates source confidence intervals and writes a `recomputed` folder in the source interval directory. Use fresh output directories for reruns. The saved package can be checked with `python verify_package.py`.
+This recalculates source confidence intervals and writes a `recomputed` folder in the source interval directory. Use fresh output directories for reruns. To check the complete archive, extract `Code_and_Data_S1.zip` and run `python verify_package.py` from the extracted directory.
 
 ## Citation and reuse
 
