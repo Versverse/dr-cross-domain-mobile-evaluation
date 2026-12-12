@@ -196,7 +196,7 @@ def main():
             updates.append({'table_index': 1, 'table_label': 'Table 2', 'row': mi+1, 'col': j+1,
                             'model': model, 'metric': metric, 'old': old, 'new': new,
                             'point_literal_unchanged': point_literal, 'changed': old != new,
-                            'reason_zh': '用已保存的逐图预测统一重算并保存置信区间过程；原来的准确率等点值不变。'})
+                            'reason_en': 'Confidence intervals were recomputed consistently from the saved per-image predictions, with the calculation process retained; the original point estimates, including accuracy, were unchanged.'})
             point_rows.append({'model': model, 'metric': metric, 'point': float(original[j]),
                                'point_display_unchanged': point_literal})
             interval_rows.append({'table': 'Table 2', 'model': model, 'metric': metric,
@@ -212,7 +212,7 @@ def main():
                                     'model': model, 'metric': metric, 'source_target': target,
                                     'old': old, 'new': new, 'point_literal_unchanged': point_literal,
                                     'changed': old != new,
-                                    'reason_zh': '使用完整精度的原固定阈值重算源域置信区间，并保存每次抽样；阈值和灵敏度/特异度点值均不变。'})
+                                    'reason_en': 'Source-domain confidence intervals were recomputed using the full-precision original fixed thresholds, and every bootstrap draw was retained; thresholds and sensitivity/specificity point estimates were unchanged.'})
                     interval_rows.append({'table': 'Table 5', 'model': model, 'metric': f'{metric}_{target}',
                                           'point': float(point), 'ci_low': float(op_ci[0,k]), 'ci_high': float(op_ci[1,k])})
         draw_fields = ['draw_1based']+METRICS+[f'sensitivity_{t}' for t in TARGETS]+[f'specificity_{t}' for t in TARGETS]

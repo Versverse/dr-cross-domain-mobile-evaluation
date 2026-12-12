@@ -10,7 +10,7 @@
     "new": "82.67 (79.81–85.41)",
     "point_literal_unchanged": "82.67",
     "changed": true,
-    "reason_zh": "用已保存的逐图预测统一重算并保存置信区间过程；原来的准确率等点值不变。"
+    "reason_en": "Confidence intervals were recomputed consistently from the saved per-image predictions, with the calculation process retained; the original point estimates, including accuracy, were unchanged."
   },
   {
     "table_index": 1,
@@ -23,7 +23,7 @@
     "new": "66.10 (61.19–70.74)",
     "point_literal_unchanged": "66.10",
     "changed": true,
-    "reason_zh": "用已保存的逐图预测统一重算并保存置信区间过程；原来的准确率等点值不变。"
+    "reason_en": "Confidence intervals were recomputed consistently from the saved per-image predictions, with the calculation process retained; the original point estimates, including accuracy, were unchanged."
   },
   {
     "table_index": 1,
@@ -36,7 +36,7 @@
     "new": "0.8976 (0.8720–0.9194)",
     "point_literal_unchanged": "0.8976",
     "changed": true,
-    "reason_zh": "用已保存的逐图预测统一重算并保存置信区间过程；原来的准确率等点值不变。"
+    "reason_en": "Confidence intervals were recomputed consistently from the saved per-image predictions, with the calculation process retained; the original point estimates, including accuracy, were unchanged."
   },
   {
     "table_index": 1,
@@ -49,7 +49,7 @@
     "new": "90.94 (87.59–94.04)",
     "point_literal_unchanged": "90.94",
     "changed": true,
-    "reason_zh": "用已保存的逐图预测统一重算并保存置信区间过程；原来的准确率等点值不变。"
+    "reason_en": "Confidence intervals were recomputed consistently from the saved per-image predictions, with the calculation process retained; the original point estimates, including accuracy, were unchanged."
   },
   {
     "table_index": 1,
@@ -62,7 +62,7 @@
     "new": "93.79 (91.46–96.02)",
     "point_literal_unchanged": "93.79",
     "changed": true,
-    "reason_zh": "用已保存的逐图预测统一重算并保存置信区间过程；原来的准确率等点值不变。"
+    "reason_en": "Confidence intervals were recomputed consistently from the saved per-image predictions, with the calculation process retained; the original point estimates, including accuracy, were unchanged."
   },
   {
     "table_index": 1,
@@ -75,7 +75,7 @@
     "new": "0.9717 (0.9603–0.9816)",
     "point_literal_unchanged": "0.9717",
     "changed": true,
-    "reason_zh": "用已保存的逐图预测统一重算并保存置信区间过程；原来的准确率等点值不变。"
+    "reason_en": "Confidence intervals were recomputed consistently from the saved per-image predictions, with the calculation process retained; the original point estimates, including accuracy, were unchanged."
   },
   {
     "table_index": 1,
@@ -88,7 +88,7 @@
     "new": "83.49 (80.76–86.08)",
     "point_literal_unchanged": "83.49",
     "changed": true,
-    "reason_zh": "用已保存的逐图预测统一重算并保存置信区间过程；原来的准确率等点值不变。"
+    "reason_en": "Confidence intervals were recomputed consistently from the saved per-image predictions, with the calculation process retained; the original point estimates, including accuracy, were unchanged."
   },
   {
     "table_index": 1,
@@ -101,7 +101,7 @@
     "new": "68.95 (64.14–73.37)",
     "point_literal_unchanged": "68.95",
     "changed": true,
-    "reason_zh": "用已保存的逐图预测统一重算并保存置信区间过程；原来的准确率等点值不变。"
+    "reason_en": "Confidence intervals were recomputed consistently from the saved per-image predictions, with the calculation process retained; the original point estimates, including accuracy, were unchanged."
   },
   {
     "table_index": 1,
@@ -114,7 +114,7 @@
     "new": "0.9160 (0.8963–0.9334)",
     "point_literal_unchanged": "0.9160",
     "changed": true,
-    "reason_zh": "用已保存的逐图预测统一重算并保存置信区间过程；原来的准确率等点值不变。"
+    "reason_en": "Confidence intervals were recomputed consistently from the saved per-image predictions, with the calculation process retained; the original point estimates, including accuracy, were unchanged."
   },
   {
     "table_index": 1,
@@ -127,7 +127,7 @@
     "new": "93.96 (91.13–96.50)",
     "point_literal_unchanged": "93.96",
     "changed": true,
-    "reason_zh": "用已保存的逐图预测统一重算并保存置信区间过程；原来的准确率等点值不变。"
+    "reason_en": "Confidence intervals were recomputed consistently from the saved per-image predictions, with the calculation process retained; the original point estimates, including accuracy, were unchanged."
   },
   {
     "table_index": 1,
@@ -140,7 +140,7 @@
     "new": "92.41 (89.74–94.79)",
     "point_literal_unchanged": "92.41",
     "changed": true,
-    "reason_zh": "用已保存的逐图预测统一重算并保存置信区间过程；原来的准确率等点值不变。"
+    "reason_en": "Confidence intervals were recomputed consistently from the saved per-image predictions, with the calculation process retained; the original point estimates, including accuracy, were unchanged."
   },
   {
     "table_index": 1,
@@ -153,7 +153,7 @@
     "new": "0.9792 (0.9695–0.9873)",
     "point_literal_unchanged": "0.9792",
     "changed": true,
-    "reason_zh": "用已保存的逐图预测统一重算并保存置信区间过程；原来的准确率等点值不变。"
+    "reason_en": "Confidence intervals were recomputed consistently from the saved per-image predictions, with the calculation process retained; the original point estimates, including accuracy, were unchanged."
   },
   {
     "table_index": 1,
@@ -166,7 +166,7 @@
     "new": "84.31 (81.58–86.77)",
     "point_literal_unchanged": "84.31",
     "changed": true,
-    "reason_zh": "用已保存的逐图预测统一重算并保存置信区间过程；原来的准确率等点值不变。"
+    "reason_en": "Confidence intervals were recomputed consistently from the saved per-image predictions, with the calculation process retained; the original point estimates, including accuracy, were unchanged."
   },
   {
     "table_index": 1,
@@ -179,7 +179,7 @@
     "new": "70.33 (65.52–74.74)",
     "point_literal_unchanged": "70.33",
     "changed": true,
-    "reason_zh": "用已保存的逐图预测统一重算并保存置信区间过程；原来的准确率等点值不变。"
+    "reason_en": "Confidence intervals were recomputed consistently from the saved per-image predictions, with the calculation process retained; the original point estimates, including accuracy, were unchanged."
   },
   {
     "table_index": 1,
@@ -192,7 +192,7 @@
     "new": "0.9100 (0.8845–0.9320)",
     "point_literal_unchanged": "0.9100",
     "changed": true,
-    "reason_zh": "用已保存的逐图预测统一重算并保存置信区间过程；原来的准确率等点值不变。"
+    "reason_en": "Confidence intervals were recomputed consistently from the saved per-image predictions, with the calculation process retained; the original point estimates, including accuracy, were unchanged."
   },
   {
     "table_index": 1,
@@ -205,7 +205,7 @@
     "new": "90.60 (87.15–93.71)",
     "point_literal_unchanged": "90.60",
     "changed": true,
-    "reason_zh": "用已保存的逐图预测统一重算并保存置信区间过程；原来的准确率等点值不变。"
+    "reason_en": "Confidence intervals were recomputed consistently from the saved per-image predictions, with the calculation process retained; the original point estimates, including accuracy, were unchanged."
   },
   {
     "table_index": 1,
@@ -218,7 +218,7 @@
     "new": "95.17 (93.04–97.14)",
     "point_literal_unchanged": "95.17",
     "changed": true,
-    "reason_zh": "用已保存的逐图预测统一重算并保存置信区间过程；原来的准确率等点值不变。"
+    "reason_en": "Confidence intervals were recomputed consistently from the saved per-image predictions, with the calculation process retained; the original point estimates, including accuracy, were unchanged."
   },
   {
     "table_index": 1,
@@ -231,7 +231,7 @@
     "new": "0.9816 (0.9729–0.9889)",
     "point_literal_unchanged": "0.9816",
     "changed": true,
-    "reason_zh": "用已保存的逐图预测统一重算并保存置信区间过程；原来的准确率等点值不变。"
+    "reason_en": "Confidence intervals were recomputed consistently from the saved per-image predictions, with the calculation process retained; the original point estimates, including accuracy, were unchanged."
   },
   {
     "table_index": 4,
@@ -245,7 +245,7 @@
     "new": "90.27 (86.82–93.31)",
     "point_literal_unchanged": "90.27",
     "changed": true,
-    "reason_zh": "使用完整精度的原固定阈值重算源域置信区间，并保存每次抽样；阈值和灵敏度/特异度点值均不变。"
+    "reason_en": "Source-domain confidence intervals were recomputed using the full-precision original fixed thresholds, and every bootstrap draw was retained; thresholds and sensitivity/specificity point estimates were unchanged."
   },
   {
     "table_index": 4,
@@ -259,7 +259,7 @@
     "new": "95.63 (93.68–97.41)",
     "point_literal_unchanged": "95.63",
     "changed": true,
-    "reason_zh": "使用完整精度的原固定阈值重算源域置信区间，并保存每次抽样；阈值和灵敏度/特异度点值均不变。"
+    "reason_en": "Source-domain confidence intervals were recomputed using the full-precision original fixed thresholds, and every bootstrap draw was retained; thresholds and sensitivity/specificity point estimates were unchanged."
   },
   {
     "table_index": 4,
@@ -273,7 +273,7 @@
     "new": "95.30 (92.75–97.56)",
     "point_literal_unchanged": "95.30",
     "changed": true,
-    "reason_zh": "使用完整精度的原固定阈值重算源域置信区间，并保存每次抽样；阈值和灵敏度/特异度点值均不变。"
+    "reason_en": "Source-domain confidence intervals were recomputed using the full-precision original fixed thresholds, and every bootstrap draw was retained; thresholds and sensitivity/specificity point estimates were unchanged."
   },
   {
     "table_index": 4,
@@ -287,7 +287,7 @@
     "new": "92.64 (90.00–94.97)",
     "point_literal_unchanged": "92.64",
     "changed": true,
-    "reason_zh": "使用完整精度的原固定阈值重算源域置信区间，并保存每次抽样；阈值和灵敏度/特异度点值均不变。"
+    "reason_en": "Source-domain confidence intervals were recomputed using the full-precision original fixed thresholds, and every bootstrap draw was retained; thresholds and sensitivity/specificity point estimates were unchanged."
   },
   {
     "table_index": 4,
@@ -301,7 +301,7 @@
     "new": "98.32 (96.69–99.65)",
     "point_literal_unchanged": "98.32",
     "changed": true,
-    "reason_zh": "使用完整精度的原固定阈值重算源域置信区间，并保存每次抽样；阈值和灵敏度/特异度点值均不变。"
+    "reason_en": "Source-domain confidence intervals were recomputed using the full-precision original fixed thresholds, and every bootstrap draw was retained; thresholds and sensitivity/specificity point estimates were unchanged."
   },
   {
     "table_index": 4,
@@ -315,7 +315,7 @@
     "new": "91.26 (88.45–93.77)",
     "point_literal_unchanged": "91.26",
     "changed": true,
-    "reason_zh": "使用完整精度的原固定阈值重算源域置信区间，并保存每次抽样；阈值和灵敏度/特异度点值均不变。"
+    "reason_en": "Source-domain confidence intervals were recomputed using the full-precision original fixed thresholds, and every bootstrap draw was retained; thresholds and sensitivity/specificity point estimates were unchanged."
   },
   {
     "table_index": 4,
@@ -329,7 +329,7 @@
     "new": "99.33 (98.31–100.00)",
     "point_literal_unchanged": "99.33",
     "changed": true,
-    "reason_zh": "使用完整精度的原固定阈值重算源域置信区间，并保存每次抽样；阈值和灵敏度/特异度点值均不变。"
+    "reason_en": "Source-domain confidence intervals were recomputed using the full-precision original fixed thresholds, and every bootstrap draw was retained; thresholds and sensitivity/specificity point estimates were unchanged."
   },
   {
     "table_index": 4,
@@ -343,7 +343,7 @@
     "new": "87.13 (83.81–90.12)",
     "point_literal_unchanged": "87.13",
     "changed": true,
-    "reason_zh": "使用完整精度的原固定阈值重算源域置信区间，并保存每次抽样；阈值和灵敏度/特异度点值均不变。"
+    "reason_en": "Source-domain confidence intervals were recomputed using the full-precision original fixed thresholds, and every bootstrap draw was retained; thresholds and sensitivity/specificity point estimates were unchanged."
   },
   {
     "table_index": 1,
@@ -356,7 +356,7 @@
     "new": "83.22 (80.49–85.95)",
     "point_literal_unchanged": "83.22",
     "changed": true,
-    "reason_zh": "用已保存的逐图预测统一重算并保存置信区间过程；原来的准确率等点值不变。"
+    "reason_en": "Confidence intervals were recomputed consistently from the saved per-image predictions, with the calculation process retained; the original point estimates, including accuracy, were unchanged."
   },
   {
     "table_index": 1,
@@ -369,7 +369,7 @@
     "new": "67.69 (62.76–72.21)",
     "point_literal_unchanged": "67.69",
     "changed": true,
-    "reason_zh": "用已保存的逐图预测统一重算并保存置信区间过程；原来的准确率等点值不变。"
+    "reason_en": "Confidence intervals were recomputed consistently from the saved per-image predictions, with the calculation process retained; the original point estimates, including accuracy, were unchanged."
   },
   {
     "table_index": 1,
@@ -382,7 +382,7 @@
     "new": "0.9152 (0.8948–0.9332)",
     "point_literal_unchanged": "0.9152",
     "changed": true,
-    "reason_zh": "用已保存的逐图预测统一重算并保存置信区间过程；原来的准确率等点值不变。"
+    "reason_en": "Confidence intervals were recomputed consistently from the saved per-image predictions, with the calculation process retained; the original point estimates, including accuracy, were unchanged."
   },
   {
     "table_index": 1,
@@ -395,7 +395,7 @@
     "new": "94.63 (91.88–96.90)",
     "point_literal_unchanged": "94.63",
     "changed": true,
-    "reason_zh": "用已保存的逐图预测统一重算并保存置信区间过程；原来的准确率等点值不变。"
+    "reason_en": "Confidence intervals were recomputed consistently from the saved per-image predictions, with the calculation process retained; the original point estimates, including accuracy, were unchanged."
   },
   {
     "table_index": 1,
@@ -408,7 +408,7 @@
     "new": "92.64 (89.98–95.05)",
     "point_literal_unchanged": "92.64",
     "changed": true,
-    "reason_zh": "用已保存的逐图预测统一重算并保存置信区间过程；原来的准确率等点值不变。"
+    "reason_en": "Confidence intervals were recomputed consistently from the saved per-image predictions, with the calculation process retained; the original point estimates, including accuracy, were unchanged."
   },
   {
     "table_index": 1,
@@ -421,6 +421,6 @@
     "new": "0.9808 (0.9723–0.9882)",
     "point_literal_unchanged": "0.9808",
     "changed": true,
-    "reason_zh": "用已保存的逐图预测统一重算并保存置信区间过程；原来的准确率等点值不变。"
+    "reason_en": "Confidence intervals were recomputed consistently from the saved per-image predictions, with the calculation process retained; the original point estimates, including accuracy, were unchanged."
   }
 ]

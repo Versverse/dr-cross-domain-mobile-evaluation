@@ -35,7 +35,7 @@ The input CSV removes the source file's machine-specific image paths, copies eve
 
 ## Files
 
-- `executed/table_cell_updates.json`: 32 old/new cell strings, 0-based DOCX table/row/column locations, and Chinese explanations. It records the numerical revision mapping and does not edit a DOCX.
+- `executed/table_cell_updates.json`: 32 old/new cell strings, 0-based DOCX table/row/column locations, and English explanations. It records the numerical revision mapping and does not edit a DOCX.
 - `executed/APTOS_image_draw_indices_seed42.npy`: all 2,000 actual draws, with 0-based image positions as little-endian int16.
 - `executed/APTOS_image_order.csv`: map from saved draw positions to image identifiers and labels.
 - `executed/*_source_bootstrap_draws.csv`: all six metric and eight operating-point values for every replicate and model.

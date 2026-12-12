@@ -13,7 +13,7 @@
     "searched": [
       "original APTOS_retest.ipynb",
       "original Downloads Python/notebook files by bootstrap/resample/percentile/RNG keywords",
-      "original 新数据汇总 Python/notebook files",
+      "original Python/notebook files from the New Data Summary folder",
       "existing paper work/package scripts"
     ],
     "finding": "Original training/evaluation notebook contains point-metric calculations, not the Table 2 source bootstrap implementation. Later calibration/bootstrap scripts and external paired-examination calculations exist but do not restore the exact original source Table 2 and Table 5 interval stream.",
