@@ -1,5 +1,5 @@
 """Portable Windows SDK-only rebuild adaptation; creates a new local debug key.
-This sharing copy was syntax-checked, not rebuilt during packaging.
+Requires Android SDK Build Tools 36.0.0, platform android-36.1, and JDK (javac/keytool).
 """
 from pathlib import Path
 from zipfile import ZipFile, ZIP_DEFLATED

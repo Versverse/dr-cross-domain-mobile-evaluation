@@ -144,5 +144,5 @@ for key in ['threshold_table','calibration_table']:
     md+=['| '+' | '.join(row)+' |' for row in table['rows']]
     md+=['',table['note'],'']
 md+=['## Verification results','','Independent image-level recounts, all 32 threshold results, all threshold bootstrap draws, and every external cluster-bootstrap draw passed. Calibration point estimates were also checked using bisection and a design-matrix Newton fit. See independent_verification.json.','', 'The original pixels in panels A/B of Figure 2 are unchanged. The lower panels retain the original 10-bin point estimates, and the external error bars use a bootstrap of the 874 examination clusters with fixed bin membership. The SVG combines raster panels A/B with vector panels below; the complete figure is not represented as fully vector.','']
-(B/'分析完成说明与可入稿内容.md').write_text('\n'.join(md),encoding='utf-8')
+(B/'supplementary_analysis_summary.md').write_text('\n'.join(md),encoding='utf-8')
 print(json.dumps(verification,ensure_ascii=False,indent=2))

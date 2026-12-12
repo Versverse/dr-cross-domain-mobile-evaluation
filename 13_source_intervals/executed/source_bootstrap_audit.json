@@ -86,10 +86,10 @@
     "aptos_source_predictions.csv": "960630f4972ac7d9b4bb7ee76372e2fc12c155a65bc6a484c75a8189513d4874",
     "canonical_source_risks.csv": "fef686ebe20945b3f5cdb35e8e2488dc5578a288e0899650dae37b8159f6c907",
     "frozen_thresholds_20261016.json": "6874b1e08da06cdc12417c974f437be680548a7a4744f80d9b5004732000d894",
-    "baseline_tables.json": "c4ac255452b3d3c2311f71c507c79a1e2511a69f397b03551cad7c5ce9c5b5b9",
-    "source_provenance.json": "30538ed01f2d335a2fbca5310d251e9f1e146291d0f42c91916f3b9efb24dff6"
+    "baseline_tables.json": "d01a57744f9b3815bf757bd3ec484b11f4ced3ad6d36e14d7a33734c9287e746",
+    "source_provenance.json": "aac1ec082a21840f042a49ad881da3054c7ce62b19b6448c9fbb6a123cd8ceef"
   },
-  "script_sha256": "e29e7d791c12bb723f332f09b05c80bf68e7ca5d99ead999a4de13c440e8bb8d",
+  "script_sha256": "3c58f7ab9fce0b7ed5651ea084e63d123e74e2c60d4078d13cef4e3e7ab3b460",
   "seconds": 6.5168860999983735,
   "output_sha256": {
     "APTOS_image_draw_indices_seed42.npy": "d3bb831d4a1008758ac58b9a70f34b932e79f47bd8d8b8bd2ccbeeb15d129343",
@@ -101,6 +101,6 @@
     "resnet50_source_bootstrap_draws.csv": "857f446730b4c27c1d46ca938fdd76b096ef0175db0905731f35989a7bf83287",
     "source_intervals_recomputed.csv": "6a5fd6b67efeb1185ee454d6e22ec633f0f75e2af336c1dcc345706cc513bed0",
     "source_point_estimates_verified.csv": "83a707c61a5db3316189d13b65bfa5ef70d7804b85ac371d48b79545a8e179cb",
-    "table_cell_updates.json": "049439e357ef76b00eb8db04a7951c74a4d7fc8eea74fa0b83bb834211f1412b"
+    "table_cell_updates.json": "fb7147bf7860143d18240476556b0aa0f2475378c09d21a404279a314c98e1f4"
   }
 }

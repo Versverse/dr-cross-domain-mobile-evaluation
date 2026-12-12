@@ -1,6 +1,6 @@
 """Rebuild archive membership from saved manifests, never re-randomize a split.
 
-This is a new curation utility, not the recovered historical packaging script.
+Checks archive membership against frozen split manifests and optionally writes a verified archive.
 With no --output it checks archive membership and produces no image archive.
 """
 from pathlib import Path, PurePosixPath

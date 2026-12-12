@@ -21,7 +21,7 @@
   },
   "prepared_input_sha256": {
     "aptos_source_predictions.csv": "960630f4972ac7d9b4bb7ee76372e2fc12c155a65bc6a484c75a8189513d4874",
-    "baseline_tables.json": "c4ac255452b3d3c2311f71c507c79a1e2511a69f397b03551cad7c5ce9c5b5b9",
+    "baseline_tables.json": "d01a57744f9b3815bf757bd3ec484b11f4ced3ad6d36e14d7a33734c9287e746",
     "canonical_source_risks.csv": "fef686ebe20945b3f5cdb35e8e2488dc5578a288e0899650dae37b8159f6c907",
     "frozen_thresholds_20261016.json": "6874b1e08da06cdc12417c974f437be680548a7a4744f80d9b5004732000d894"
   }

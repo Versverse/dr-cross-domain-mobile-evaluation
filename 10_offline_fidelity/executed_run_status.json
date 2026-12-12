@@ -116,7 +116,7 @@
       "csv_sha256": "72bec27675d5155c78e8b8a55b8709f818838551b1aed26789a48d3b122483eb",
       "pytorch_threads": 4,
       "tflite_threads": 4,
-      "source_status": "<LOCAL_USER>\\Documents\\Codex\\2026-10-06\\academic-research-suite-ars-revision-coach-2\\outputs\\luqing paper\\work\\revision_20261016\\runtime_validation\\full_results\\run_status.json"
+      "source_status": "[LOCAL_WORKSPACE]\\work\\revision_20261016\\runtime_validation\\full_results\\run_status.json"
     },
     "mobilenetv3_large": {
       "spec": {
@@ -181,7 +181,7 @@
       "csv_sha256": "419a8862913eb20785fcd72230582406103889ab8d3ada9020781676efb740aa",
       "pytorch_threads": 2,
       "tflite_threads": 2,
-      "source_status": "<LOCAL_USER>\\Documents\\Codex\\2026-10-06\\academic-research-suite-ars-revision-coach-2\\outputs\\luqing paper\\work\\revision_20261016\\runtime_validation\\full_results_mobilenetv3_large\\run_status.json"
+      "source_status": "[LOCAL_WORKSPACE]\\work\\revision_20261016\\runtime_validation\\full_results_mobilenetv3_large\\run_status.json"
     },
     "mobilevit_s": {
       "spec": {
@@ -246,7 +246,7 @@
       "csv_sha256": "df66b411a2a87f03504b8e06dd764f877e4b2a63b95a3ef72e61830e6a5266e0",
       "pytorch_threads": 2,
       "tflite_threads": 2,
-      "source_status": "<LOCAL_USER>\\Documents\\Codex\\2026-10-06\\academic-research-suite-ars-revision-coach-2\\outputs\\luqing paper\\work\\revision_20261016\\runtime_validation\\selected_results_mobilevit_s\\run_status.json"
+      "source_status": "[LOCAL_WORKSPACE]\\work\\revision_20261016\\runtime_validation\\selected_results_mobilevit_s\\run_status.json"
     },
     "resnet50": {
       "spec": {
@@ -311,7 +311,7 @@
       "csv_sha256": "0c1ac868152a87d734c2821bb39f1631c71a477175f03875dd34d09f18364b7a",
       "pytorch_threads": 2,
       "tflite_threads": 2,
-      "source_status": "<LOCAL_USER>\\Documents\\Codex\\2026-10-06\\academic-research-suite-ars-revision-coach-2\\outputs\\luqing paper\\work\\revision_20261016\\runtime_validation\\selected_results_resnet50\\run_status.json"
+      "source_status": "[LOCAL_WORKSPACE]\\work\\revision_20261016\\runtime_validation\\selected_results_resnet50\\run_status.json"
     }
   },
   "thresholds": {

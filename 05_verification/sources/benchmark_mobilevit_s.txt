@@ -9,7 +9,7 @@ command: [source]/AppData\Local\Android\Sdk\platform-tools\adb.exe shell /data/l
 ===== adb push =====
 adb.exe : [source]/Desktop\fixed_DR\dr_fixed_split_tflite_exports\tflite\aptos_fixedsplit_mobilevit_s_float32.tfl
 ite: 1 file pushed, 0 skipped. 27.0 MB/s (19930440 bytes in 0.704s)
-At [source]/Documents\Codex\2026-06-29\i-have-a-processed-aptos-2019\work\run_fixedsplit_android_benchmark.ps1:38
+At [LOCAL_WORKSPACE]\work\run_fixedsplit_android_benchmark.ps1:38
  char:19
 +         $result = & $adb @ArgsList 2>&1
 +                   ~~~~~~~~~~~~~~~~~~~~~
@@ -31,7 +31,7 @@ INFO: #threads used for CPU inference: [4]
 INFO: Use xnnpack: [1]
 INFO: Loaded model /data/local/tmp/aptos_fixedsplit_mobilevit_s_float32.tflite
 adb.exe : INFO: Initialized TensorFlow Lite runtime.
-At [source]/Documents\Codex\2026-06-29\i-have-a-processed-aptos-2019\work\run_fixedsplit_android_benchmark.ps1:24
+At [LOCAL_WORKSPACE]\work\run_fixedsplit_android_benchmark.ps1:24
 3 char:28
 +         $benchmarkOutput = & $adb @benchmarkArgs 2>&1
 +                            ~~~~~~~~~~~~~~~~~~~~~~~~~~

@@ -33,7 +33,7 @@
       "frozen_thresholds_sha256": "6874b1e08da06cdc12417c974f437be680548a7a4744f80d9b5004732000d894"
     }
   },
-  "input_manifest": "[LOCAL_BUILD_WORKSPACE]\\outputs\\luqing paper\\新增实验材料_20261016\\fidelity_inputs\\manifest.tsv",
+  "input_manifest": "[LOCAL_BUILD_WORKSPACE]\\outputs\\luqing_paper\\additional_materials_20261016\\fidelity_inputs\\manifest.tsv",
   "original_source_sha256": "c35796b2fcaeed7ba96bcee10cc9aeb53ac651ba868628b13f67aebf299ef4ff",
   "java_source_sha256": "7d3814646803322f594f65cac7fffe7e6c662dccca86fbbb8daec98f401ca942",
   "aar_sources": [

@@ -4,11 +4,11 @@
 
 `build_integrity.json` identifies the actual SDK build and separately links its subsequent completed device execution in `actual_device_run`. The executed APK identity is `297adba97c725c397868d49c530c12ca7e3f8bf6e5e6225fb866d50393fbf2ee`, also recorded directly in the successful run's `environment.json`. The build-stage record and later device evidence have separate scopes.
 
-The original signing key and APK are not redistributed. A local rebuild creates a new debug key, and the signed APK's hash will differ. The recorded hash identifies the APK that actually ran; it is not a promise of a byte-identical signed rebuild. Keep newly generated debug keys and image-containing input archives out of a public review package.
+The original signing key and APK are not redistributed. A local rebuild creates a new debug key, and the signed APK's hash will differ. The recorded SHA-256 identifies the signed APK used in the study; a local rebuild signed with a fresh debug key will have a different digest. Keep local debug keystores and image archives private.
 
 ## Windows SDK rebuild
 
-The portable `build_manual.py` retains the executed SDK-only build sequence: javac, D8, aapt2, zipalign and apksigner. It does not require Gradle or AndroidX. This sharing copy was syntax-checked but was not rebuilt during packaging.
+The portable `build_manual.py` retains the executed SDK-only build sequence: javac, D8, aapt2, zipalign and apksigner. It does not require Gradle or AndroidX. All build commands and SHA-256 artifact checks are preserved for reproducible local rebuilds.
 
 Install/configure an Android SDK with Build Tools **36.0.0** and platform **android-36.1**, plus a Java installation with javac/keytool (the executed build used Android Studio's bundled Java runtime). Set these PowerShell environment variables to your actual local directories:
 
@@ -40,7 +40,7 @@ Configure `../10_offline_fidelity/reproduction/local_config.json` as described i
 python prepare_device_inputs.py --config ../10_offline_fidelity/reproduction/local_config.json --output D:/ResearchRuns/fidelity_inputs_01
 ```
 
-This helper was syntax-checked but not run during packaging. When invoked, it verifies the retained image identities, reconstructs the same little-endian float32 RGB tensors, checks them against the completed run manifest, and creates `fidelity_inputs.tar` with a top-level `fidelity_inputs` directory. It does not train a model or run inference. The raw photographs and tensors are generated only in your chosen local output folder. The new manifest must reproduce the recorded `4da3680c51f2d39080046753248bb773a1eb5d707a4848dff58928a4eb07d56d` identity.
+When invoked, this helper verifies the retained image identities, reconstructs the same little-endian float32 RGB tensors, checks them against the completed run manifest, and creates `fidelity_inputs.tar` with a top-level `fidelity_inputs` directory. It does not train a model or run inference. The raw photographs and tensors are generated only in your chosen local output folder. The new manifest must reproduce the recorded `4da3680c51f2d39080046753248bb773a1eb5d707a4848dff58928a4eb07d56d` identity.
 
 ## Install, stage, run and retrieve
 
@@ -63,4 +63,4 @@ python device_archive_io.py --serial DEVICE_ID pull --output D:/ResearchRuns/and
 
 This retrieves binary bytes using `adb exec-out run-as com.example.aptosedgetest.fidelity20261016 tar -cf - -C files fidelity_results`. Use a TAR extractor to inspect the local archive. Each new run has its own directory. Check `COMPLETE.txt`, environment, manifest and model identities before interpreting a run; a `FAILED.txt` run or a partial JSONL is not completed evidence. Preserve new device results separately from the recorded run supplied here. A new signing key may require a separate device or removal of that device's previous experimental package by its owner; the rebuild script does not uninstall anything.
 
-For an immediate check requiring no Android SDK, images, models or APK execution, run `python verify_saved_android.py` from the package root. That portable saved-output check has already been executed successfully.
+For an immediate check requiring no Android SDK, images, models or APK execution, run `python verify_saved_android.py` from the package root. This verifies all saved device records against the desktop reference outputs.

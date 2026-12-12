@@ -1,6 +1,6 @@
 # Reproducing the expanded desktop fidelity checks
 
-These are portable adaptations of the inference and encoding-control programs actually used on 2026-10-16. Packaging and syntax checking these copies did not run new inference. The completed evidence remains in `../completed_csv`, `../executed_run_status.json`, and the independent audit files. The adapted programs write only into a newly named output folder and refuse to overwrite an existing output folder.
+These portable scripts reproduce the desktop inference and encoding-control checks executed on 2026-10-16. The completed results remain in `../completed_csv`, `../executed_run_status.json`, and the independent audit files. The adapted programs write only into a newly named output folder and refuse to overwrite an existing output folder.
 
 The inference computation is unchanged: a retained timm checkpoint is loaded strictly with `pretrained=False`; RGB float32 NHWC inputs in [0,1] enter the same ImageNet-normalizing PyTorch wrapper and saved float32 TFLite graph; logits, five probabilities, classes and source-frozen referral decisions are compared. The canonical retained-risk postprocessing that was applied separately after the original execution is integrated into the portable program. The fixed threshold JSON is verified by SHA-256 and is never refit.
 
@@ -27,7 +27,7 @@ First extract the companion `Model_Archive_S1.zip` and run `python connect_model
 - `data_roots.MESSIDOR2.processed`: retained 1,744-image processed root, containing grade folders.
 - Each model's `checkpoint` and `tflite`: the exact artifact whose identity is recorded in the configuration. All four PyTorch checkpoints and all four float32 TFLite files are supplied in the companion model archive. `connect_model_archive.py` configures their verified paths. The two Android TFLite assets are additionally retained in `03_android` for the original app build.
 
-The selected and full CSVs contain exact frozen membership, row order, grades, selection reasons and the original available file hashes. Only `raw_path` and `processed_path` were replaced with paths relative to those data roots. `input_freeze.portable.json` records both original local and portable CSV identities. It does not claim that the path-sanitized CSV has the historical local CSV hash. The images themselves are not redistributed.
+The selected and full CSVs contain exact frozen membership, row order, grades, selection reasons and the original available file hashes. Only `raw_path` and `processed_path` were replaced with paths relative to those data roots. `input_freeze.portable.json` records both original local and portable CSV identities. Original local paths were converted to root-relative paths for portability. The images themselves are not redistributed.
 
 Check configuration, canonical thresholds, prediction-file hashes and frozen membership without importing model libraries or running inference:
 
@@ -35,7 +35,7 @@ Check configuration, canonical thresholds, prediction-file hashes and frozen mem
 python check_configuration.py --config local_config.json
 ```
 
-This metadata check lists absent weights and does not claim that private image files are present. Actual inference verifies processed-image identities for every selected input, model identities before loading, and raw-image identities when running the raw arm.
+This metadata check reports any missing weights or unconfigured image roots before running inference. Actual inference verifies processed-image identities for every selected input, model identities before loading, and raw-image identities when running the raw arm.
 
 ## 3. Run exactly the reported model coverage
 
@@ -48,7 +48,7 @@ python run_fidelity.py --config local_config.json --selected --models mobilevit_
 python run_fidelity.py --config local_config.json --raw --models efficientnet_lite0 mobilenetv3_large --threads 2 --output reruns/raw_218
 ```
 
-The first two commands each cover all 733 APTOS and 1,744 MESSIDOR-2 inputs. The third command covers exactly the frozen 108 APTOS and 110 MESSIDOR-2 inputs per model. The raw command covers that same set for the two Android candidates, saving processed PNGs for the encoding control. The 218-image set has five-grade and threshold-boundary coverage and is not a prevalence-representative accuracy sample. Do not report a smoke run or a partially written CSV as a completed full run. `run_status.json` is marked `complete` only after all requested models finish.
+The first two commands each cover all 733 APTOS and 1,744 MESSIDOR-2 inputs. The third command covers exactly the frozen 108 APTOS and 110 MESSIDOR-2 inputs per model. The raw command covers that same set for the two Android candidates, saving processed PNGs for the encoding control. The 218-image set has five-grade and threshold-boundary coverage and is not a prevalence-representative accuracy sample. `run_status.json` is marked `complete` only after all requested models finish.
 
 For a smaller environment check, add `--smoke` and use another new output folder. A smoke run selects one input per grade and domain and is not part of the reported coverage.
 

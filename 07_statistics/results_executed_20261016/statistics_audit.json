@@ -8,7 +8,7 @@
   },
   "source_inputs": [
     {
-      "path": "[source]/messidor-2 原数据双眼标签.csv",
+      "path": "[source]/messidor-2_original_paired_eye_labels.csv",
       "sha256": "d52696ff9e289feb9cf08a7f1ccc5e9a8f63bb5d6a305cc55f5b873fa06d22d3",
       "bytes": 38423
     },
